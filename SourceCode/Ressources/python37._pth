@@ -1,0 +1,7 @@
+python37.zip
+site-packages
+.
+../jsonpy
+../jsonpy/mymodules.zip
+# Uncomment to run site.main() automatically
+#import site

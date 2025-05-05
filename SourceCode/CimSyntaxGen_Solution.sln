@@ -1,0 +1,30 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.7.34202.233
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CimSyntaxGen", "CimSyntaxGen.csproj", "{BA41F544-D6A8-48C0-9E83-D3C6543A3D04}"
+EndProject
+Project("{54435603-DBB4-11D2-8724-00A0C9A8B90C}") = "SetupCimSyntaxGen", "SetupCimSyntaxGen\SetupCimSyntaxGen.vdproj", "{001D2634-B019-4F47-8781-68A377B22E11}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{BA41F544-D6A8-48C0-9E83-D3C6543A3D04}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BA41F544-D6A8-48C0-9E83-D3C6543A3D04}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BA41F544-D6A8-48C0-9E83-D3C6543A3D04}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BA41F544-D6A8-48C0-9E83-D3C6543A3D04}.Release|Any CPU.Build.0 = Release|Any CPU
+		{001D2634-B019-4F47-8781-68A377B22E11}.Debug|Any CPU.ActiveCfg = Debug
+		{001D2634-B019-4F47-8781-68A377B22E11}.Debug|Any CPU.Build.0 = Debug
+		{001D2634-B019-4F47-8781-68A377B22E11}.Release|Any CPU.ActiveCfg = Release
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {2B644228-425E-4A81-B9AB-4D09A8D0CB03}
+	EndGlobalSection
+EndGlobal

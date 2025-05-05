@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<IECManifest xmlns="http://www.iec.ch/CC/2017/IECManifest" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.iec.ch/CC/2017/IECManifest IECManifest.xsd">
+	<Copyright>
+		<Notice>
+			COPYRIGHT (c) IEC, CCDATE. This version of this XSD is part of CCPublicationName; see the CCPublicationName for full legal notices. In case of any differences between the here-below code and the IEC published content, the IEC published content remains the reference to be considered. The whole document has to be taken into account to have a full description of this code component.
+		See www.iec.ch/CCv1 for copyright details.
+		</Notice>
+		<License uri="www.iec.ch/CCv1">IEC License</License>
+	</Copyright>
+	<CodeComponent id="CCID" name="CCBlankName" content="CCfulllight" date="CCExportDate">
+		<Publication name="CCPublicationName" comment="Machine-processable format of IEC CCNUMBER-related data models for tools"/>
+	</CodeComponent>
+</IECManifest>

@@ -1,0 +1,42 @@
+
+/*************************************************************************\
+***************************************************************************
+* Product CimSyntaxGen RDF XSD generator                                  *
+* Company : Zamiren (Joinville-le-Pont France)                            *
+*                                                                         *
+***************************************************************************
+***************************************************************************                    
+*        distributed under the governance of ENTSO-E    december    2022  *
+*                                                                         *
+***************************************************************************
+*                                                                         *
+*       Credit to:                                                        *
+*                   Andre Maizener   andre.maizener@zamiren.fr            *
+*                   Jean-Luc Sanson  jean-luc.sanson@noos.fr              *
+*                                                                         *
+*       Contact: +33148854006                                             *
+*               contact@zamiren.fr                                        *
+*       site:   www.cimcontextor.net                                      *
+*                                                                         *
+***************************************************************************
+*                  evolution from previous release                        *
+* --------------   general    -----------------------                     *
+* 3.8.23                                                                  *
+*      several bug fixed                                                  *
+***************************************************************************
+*                                license                                  *
+***************************************************************************
+*opensource unde licence CeCillB                                          *    
+*                                                                         *
+* This module is delivered "as-is" without any kind of warranty.          *
+*                                                                         *
+* Zamiren or ENTSO-E cannot be taken responsible                          *
+* for any use of the tool's results.                                      *
+*                                                                         *
+*                                                                         *  
+***************************************************************************
+\*************************************************************************/
+  
+ 
+
+

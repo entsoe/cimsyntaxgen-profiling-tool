@@ -1,0 +1,102 @@
+:figure-number: 0
+:listing-number: 0
+:table-number: 0
+:figure-caption: Figure {counter:chapter}.
+:listing-caption: Listing {chapter}.
+:table-caption: Table {chapter}.
+:imagesdir: ./images
+
+:doctype: book
+:toc: macro
+:toclevels: 3
+:preamble: true
+:sectnums:
+[discrete]
+:title-page:
+image::entose_logo-h-pos.png[align="center"]
+
+
+[discrete]
+[.text-center]
+=== [.silver]#European Network of Transmission System Operators for Electricity#
+'''
+[discrete]
+[.text-center]
+= [.black]#$TITLE$#
+'''
+[discrete]
+[.text-center]
+==== [.black]#$CURRENTDATE$#
+[discrete]
+[.text-center]
+==== [.black]#APPROVED DOCUMENT#
+[discrete]
+[.text-center]
+==== [.black]#VERSION 1.0#
+
+
+[discrete]
+[.text-center]
+== [.black]#Copyright notice:#
+[.text-left]
+*Copyright © ENTSO-E. All Rights Reserved.* +
+[.text-left]
+This document and its whole translations may be copied and furnished to others, and derivative
+works that comment on or otherwise explain it or assist in its implementation may be prepared,
+copied, published and distributed, in whole or in part, without restriction of any kind, provided46
+that the above copyright notice and this paragraph are included on all such copies and
+derivative works.However, this document itself may not be modified in any way, except for
+literal and whole translation into languages other than English and under all circumstances, the
+copyright notice or references to ENTSO-E may not be removed. +
+[.text-left]
+This document and the information contained herein is provided on an "as is" basis. +
+[.text-left]
+*ENTSO-E DISCLAIMS ALL WARRANTIES, EXPRESS OR IMPLIED, INCLUDING BUT NOT
+LIMITED TO ANY WARRANTY THAT THE USE OF THE INFORMATION HEREIN WILL NOT
+INFRINGE ANY RIGHTS OR ANY IMPLIED WARRANTIES OF MERCHANTABILITY OR
+FITNESS FOR A PARTICULAR PURPOSE.*
+[discrete]
+[.text-left]
+== [.black]#Maintenance notice:#
+[.text-left]
+*This document is maintained by the ENTSO-E CIM EG. Comments or remarks are to be
+provided at [.blue]#cim@entsoe.eu#.* +
+
+[discrete]
+== [.black]#Revision History#
+[cols="1,1, 2, 5", width="80%"]
+|===
+|Version |Release |Date |Comments
+
+|0
+|1
+|$CURRENTDATE$
+|First drafting of the document.
+|===
+
+<<<
+
+toc::[]
+
+<<<
+[.text-left]
+== Objective
+[.text-left]
+The purpose of this document is to provide the contextual and assembly UML models and the
+schema of the $TITLE$.
+The schema of the $TITLE$ could be used in various business processes.
+It is not the purpose of this document to describe all the use cases, sequence diagrams,
+business processes, etc. for which this schema is to be used.
+This document shall only be referenced in an implementation guide of a specific business
+process. The content of the business process implementation guide shall be as follows:
+[.text-left]
+* Description of the business process;
+* Use case of the business process;
+* Sequence diagrams of the business process;
+* List of the schema (XSD) to be used in the business process and versions of the
+schema;
+* For each schema, dependency tables providing the necessar y information for the
+generation of the XML instances, i.e. when the optional attributes are to be used, which
+codes from which ENTSO-E codelist are to be used.
+
+<<<

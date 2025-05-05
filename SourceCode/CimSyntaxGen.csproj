@@ -1,0 +1,586 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" ToolsVersion="12.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <ProjectType>Local</ProjectType>
+    <ProductVersion>9.0.21022</ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{BA41F544-D6A8-48C0-9E83-D3C6543A3D04}</ProjectGuid>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ApplicationIcon>
+    </ApplicationIcon>
+    <AssemblyKeyContainerName>
+    </AssemblyKeyContainerName>
+    <AssemblyName>CimSyntaxGen</AssemblyName>
+    <AssemblyOriginatorKeyFile>
+    </AssemblyOriginatorKeyFile>
+    <DefaultClientScript>JScript</DefaultClientScript>
+    <DefaultHTMLPageLayout>Grid</DefaultHTMLPageLayout>
+    <DefaultTargetSchema>IE50</DefaultTargetSchema>
+    <DelaySign>false</DelaySign>
+    <OutputType>Library</OutputType>
+    <RootNamespace>CimSyntaxGen</RootNamespace>
+    <RunPostBuildEvent>OnBuildSuccess</RunPostBuildEvent>
+    <StartupObject>
+    </StartupObject>
+    <FileUpgradeFlags>
+    </FileUpgradeFlags>
+    <UpgradeBackupLocation>
+    </UpgradeBackupLocation>
+    <OldToolsVersion>3.5</OldToolsVersion>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <PublishUrl>publish\</PublishUrl>
+    <Install>true</Install>
+    <InstallFrom>Disk</InstallFrom>
+    <UpdateEnabled>false</UpdateEnabled>
+    <UpdateMode>Foreground</UpdateMode>
+    <UpdateInterval>7</UpdateInterval>
+    <UpdateIntervalUnits>Days</UpdateIntervalUnits>
+    <UpdatePeriodically>false</UpdatePeriodically>
+    <UpdateRequired>false</UpdateRequired>
+    <MapFileExtensions>true</MapFileExtensions>
+    <ApplicationRevision>0</ApplicationRevision>
+    <ApplicationVersion>1.0.0.%2a</ApplicationVersion>
+    <IsWebBootstrapper>false</IsWebBootstrapper>
+    <UseApplicationTrust>false</UseApplicationTrust>
+    <BootstrapperEnabled>true</BootstrapperEnabled>
+    <SignAssembly>true</SignAssembly>
+    <TargetFrameworkProfile />
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <OutputPath>bin\Release\CimSyntaxGen\</OutputPath>
+    <AllowUnsafeBlocks>false</AllowUnsafeBlocks>
+    <BaseAddress>285212672</BaseAddress>
+    <CheckForOverflowUnderflow>false</CheckForOverflowUnderflow>
+    <ConfigurationOverrideFile>
+    </ConfigurationOverrideFile>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <DocumentationFile>
+    </DocumentationFile>
+    <DebugSymbols>true</DebugSymbols>
+    <FileAlignment>4096</FileAlignment>
+    <NoStdLib>false</NoStdLib>
+    <NoWarn>
+    </NoWarn>
+    <Optimize>false</Optimize>
+    <RegisterForComInterop>true</RegisterForComInterop>
+    <RemoveIntegerChecks>false</RemoveIntegerChecks>
+    <TreatWarningsAsErrors>false</TreatWarningsAsErrors>
+    <WarningLevel>4</WarningLevel>
+    <DebugType>full</DebugType>
+    <ErrorReport>prompt</ErrorReport>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <OutputPath>bin\Release\CimSyntaxGen\</OutputPath>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <BaseAddress>285212672</BaseAddress>
+    <CheckForOverflowUnderflow>false</CheckForOverflowUnderflow>
+    <ConfigurationOverrideFile>
+    </ConfigurationOverrideFile>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <DocumentationFile>
+    </DocumentationFile>
+    <DebugSymbols>false</DebugSymbols>
+    <FileAlignment>4096</FileAlignment>
+    <NoStdLib>false</NoStdLib>
+    <NoWarn>
+    </NoWarn>
+    <Optimize>true</Optimize>
+    <RegisterForComInterop>true</RegisterForComInterop>
+    <RemoveIntegerChecks>false</RemoveIntegerChecks>
+    <TreatWarningsAsErrors>false</TreatWarningsAsErrors>
+    <WarningLevel>4</WarningLevel>
+    <DebugType>none</DebugType>
+    <ErrorReport>prompt</ErrorReport>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Interop.EA">
+      <HintPath>C:\Program Files (x86)\Sparx Systems\EA\Interop.EA.dll</HintPath>
+      <EmbedInteropTypes>False</EmbedInteropTypes>
+    </Reference>
+    <Reference Include="Microsoft.Bcl.AsyncInterfaces, Version=7.0.0.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>packages\Microsoft.Bcl.AsyncInterfaces.7.0.0\lib\net462\Microsoft.Bcl.AsyncInterfaces.dll</HintPath>
+    </Reference>
+    <Reference Include="Newtonsoft.Json">
+      <HintPath>lib\Newtonsoft.Json.dll</HintPath>
+    </Reference>
+    <Reference Include="System">
+      <Name>System</Name>
+    </Reference>
+    <Reference Include="System.Buffers, Version=4.0.3.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>packages\System.Buffers.4.5.1\lib\net461\System.Buffers.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Core">
+      <RequiredTargetFramework>3.5</RequiredTargetFramework>
+    </Reference>
+    <Reference Include="System.Data">
+      <Name>System.Data</Name>
+    </Reference>
+    <Reference Include="System.DirectoryServices" />
+    <Reference Include="System.Drawing">
+      <Name>System.Drawing</Name>
+    </Reference>
+    <Reference Include="System.IO.Compression" />
+    <Reference Include="System.Memory, Version=4.0.1.2, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>packages\System.Memory.4.5.5\lib\net461\System.Memory.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Numerics" />
+    <Reference Include="System.Numerics.Vectors, Version=4.1.4.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>packages\System.Numerics.Vectors.4.5.0\lib\net46\System.Numerics.Vectors.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Runtime.CompilerServices.Unsafe, Version=6.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>packages\System.Runtime.CompilerServices.Unsafe.6.0.0\lib\net461\System.Runtime.CompilerServices.Unsafe.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Text.Encodings.Web, Version=7.0.0.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>packages\System.Text.Encodings.Web.7.0.0\lib\net462\System.Text.Encodings.Web.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Text.Json, Version=7.0.0.3, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>packages\System.Text.Json.7.0.3\lib\net462\System.Text.Json.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Threading.Tasks.Extensions, Version=4.2.0.1, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>packages\System.Threading.Tasks.Extensions.4.5.4\lib\net461\System.Threading.Tasks.Extensions.dll</HintPath>
+    </Reference>
+    <Reference Include="System.ValueTuple, Version=4.0.3.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>packages\System.ValueTuple.4.5.0\lib\net47\System.ValueTuple.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Windows.Forms">
+      <Name>System.Windows.Forms</Name>
+    </Reference>
+    <Reference Include="System.Xml">
+      <Name>System.XML</Name>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Affiche.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Affiche.Designer.cs">
+      <DependentUpon>Affiche.cs</DependentUpon>
+    </Compile>
+    <Compile Include="AsciiDoc\AsciiDocESMPDocumentation.cs" />
+    <Compile Include="AsciiDoc\AsciiDocESMPSpecificDocumentation.cs" />
+    <Compile Include="AsciiDoc\AsciiDocExportDialog.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="AsciiDoc\AsciiDocExportDialog.Designer.cs">
+      <DependentUpon>AsciiDocExportDialog.cs</DependentUpon>
+    </Compile>
+    <Compile Include="AsciiDoc\AsciiDocGenerator.cs" />
+    <Compile Include="AsciiDoc\AsciiDocIEC61970Documentation.cs" />
+    <Compile Include="AsciiDoc\AsciiDocImage.cs" />
+    <Compile Include="AsciiDoc\AsciiDocStyle.cs" />
+    <Compile Include="AsciiDoc\AsciiDocTable.cs" />
+    <Compile Include="AvroGeneration\AvroArray.cs" />
+    <Compile Include="AvroGeneration\AvroEnum.cs" />
+    <Compile Include="AvroGeneration\AvroField.cs" />
+    <Compile Include="AvroGeneration\AvroGenDialog.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="AvroGeneration\AvroGenDialog.Designer.cs">
+      <DependentUpon>AvroGenDialog.cs</DependentUpon>
+    </Compile>
+    <Compile Include="AvroGeneration\AvroMapper.cs" />
+    <Compile Include="AvroGeneration\AvroNull.cs" />
+    <Compile Include="AvroGeneration\AvroPrimitive.cs" />
+    <Compile Include="AvroGeneration\AvroRecord.cs" />
+    <Compile Include="AvroGeneration\AvroTypes.cs" />
+    <Compile Include="CIMSchemaGenerator.cs" />
+    <Compile Include="CodeComp\codecomponentForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CodeComp\codecomponentForm.Designer.cs">
+      <DependentUpon>codecomponentForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="CodeComp\Comment.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CodeComp\Comment.Designer.cs">
+      <DependentUpon>Comment.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Configuration\ConfigurationEditor.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Configuration\ConfigurationEditor.Designer.cs">
+      <DependentUpon>ConfigurationEditor.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Configuration\ConfigurationManager.cs" />
+    <Compile Include="Configuration\ImportConfigurationDialog.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Configuration\ImportConfigurationDialog.Designer.cs">
+      <DependentUpon>ImportConfigurationDialog.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Constants.cs" />
+    <Compile Include="ErrorCodes.cs" />
+    <Compile Include="FileManager.cs" />
+    <Compile Include="JsonGeneration\CodelistVersion.cs" />
+    <Compile Include="JsonGeneration\DialCodelistExportToJson.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="JsonGeneration\DialCodelistExportToJson.Designer.cs">
+      <DependentUpon>DialCodelistExportToJson.cs</DependentUpon>
+    </Compile>
+    <Compile Include="JsonGeneration\DialExportCodelistToJsonTemplate.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="JsonGeneration\DialExportCodelistToJsonTemplate.Designer.cs">
+      <DependentUpon>DialExportCodelistToJsonTemplate.cs</DependentUpon>
+    </Compile>
+    <Compile Include="JsonGeneration\JsonGenerationUtilities.cs" />
+    <Compile Include="JsonGeneration\JsonMapper.cs" />
+    <Compile Include="JsonGeneration\JsonPropertiesMapper.cs" />
+    <Compile Include="JsonMaster\JsonArray.cs" />
+    <Compile Include="JsonMaster\JsonBase.cs" />
+    <Compile Include="JsonGeneration\JsonConfiguration.cs" />
+    <Compile Include="JsonMaster\JsonComparer.cs" />
+    <Compile Include="JsonMaster\JsonKeyValue.cs" />
+    <Compile Include="JsonMaster\JsonObject.cs" />
+    <Compile Include="JsonMaster\JsonString.cs" />
+    <Compile Include="JsonMaster\XOROwner.cs" />
+    <Compile Include="mesurePerformance.cs" />
+    <Compile Include="Option\AboutForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Option\AboutForm.Designer.cs">
+      <DependentUpon>AboutForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Option\DialCodelistExport.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Option\DialCodelistExport.Designer.cs">
+      <DependentUpon>DialCodelistExport.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Option\DialCodelistImport.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Option\DialCodelistImport.Designer.cs">
+      <DependentUpon>DialCodelistImport.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Option\Dialjson.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Option\Dialjson.Designer.cs">
+      <DependentUpon>Dialjson.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Option\DialStereosNamespaces.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Option\DialStereosNamespaces.Designer.cs">
+      <DependentUpon>DialStereosNamespaces.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <Compile Include="Schem501.cs" />
+    <Compile Include="Shaclegraph.cs" />
+    <Compile Include="CreateProfile.cs" />
+    <Compile Include="HtmlGen\HtmlHarmonisationDocumentation.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="MonException.cs" />
+    <Compile Include="TimeAnalysis.cs" />
+    <Compile Include="CodeLists.cs" />
+    <Compile Include="DialFile.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="DialFile.Designer.cs">
+      <DependentUpon>DialFile.cs</DependentUpon>
+    </Compile>
+    <Compile Include="DialGenerXSD.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="DialGenerXSD.Designer.cs">
+      <DependentUpon>DialGenerXSD.cs</DependentUpon>
+    </Compile>
+    <Compile Include="dicEvol.cs" />
+    <Compile Include="GenerprofilesFromXSD.cs" />
+    <Compile Include="HtmlGen\HtmlDocumentation.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="HtmlGen\HtmlENTSOEDocumentation.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="HtmlGen\HtmlEsmpCodeListDocumentation.cs" />
+    <Compile Include="HtmlGen\HtmlEsmpDocumentation.cs" />
+    <Compile Include="HtmlGen\HtmlEsmpSpecificDocumentation.cs" />
+    <Compile Include="KeyValuePair.cs" />
+    <Compile Include="manageIBO\CopyLibrary.cs" />
+    <Compile Include="manageIBO\DialMultipleRef.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="manageIBO\DialMultipleRef.Designer.cs">
+      <DependentUpon>DialMultipleRef.cs</DependentUpon>
+    </Compile>
+    <Compile Include="manageIBO\GetIBOFromDependency.cs" />
+    <Compile Include="manageIBO\ManageIBOUtilitaires.cs" />
+    <Compile Include="manageIBO\PrintPackageData.cs" />
+    <Compile Include="manageIBO\RecreateIBO.cs" />
+    <Compile Include="manageIBO\WithIBODependency.cs" />
+    <Compile Include="manageIBO\WithoutIBODependency.cs" />
+    <Compile Include="Option\DialCodeList.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Option\DialCodeList.Designer.cs">
+      <DependentUpon>DialCodeList.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Option\DialExport.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Option\DialExport.Designer.cs">
+      <DependentUpon>DialExport.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Option\Dialstereos.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Option\Dialstereos.Designer.cs">
+      <DependentUpon>Dialstereos.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Option\Dialxsd.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Option\Dialxsd.Designer.cs">
+      <DependentUpon>Dialxsd.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PElement.cs" />
+    <Compile Include="ConstanRDF.cs" />
+    <Compile Include="ConstantDefinition.cs" />
+    <Compile Include="ExpiredForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ExpiredForm.Designer.cs">
+      <DependentUpon>ExpiredForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Main.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="Option\Dialroot.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Option\Dialroot.Designer.cs">
+      <DependentUpon>Dialroot.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Option\Dialrdf.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Option\Dialrdf.Designer.cs">
+      <DependentUpon>Dialrdf.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Option\OptionForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Option\OptionForm.Designer.cs">
+      <DependentUpon>OptionForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Option\XMLProfileParameters.cs" />
+    <Compile Include="Option\XMLParser.cs" />
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+      <DependentUpon>Settings.settings</DependentUpon>
+    </Compile>
+    <Compile Include="ReadWriter.cs" />
+    <Compile Include="utilitaires-rla.cs" />
+    <Compile Include="utilitaires.cs" />
+    <Compile Include="Utilities\CeasarCipher.cs" />
+    <Compile Include="Utilities\DialogResponse.cs" />
+    <Compile Include="Utilities\LicenseDialog.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Utilities\LicenseDialog.Designer.cs">
+      <DependentUpon>LicenseDialog.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Utilities\LicenseManager.cs" />
+    <Compile Include="Utilities\Logger.cs" />
+    <Compile Include="Utilities\MsgBox.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Utilities\MsgBox.Designer.cs">
+      <DependentUpon>MsgBox.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Utilities\ProgressWindow.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Utilities\ProgressWindow.Designer.cs">
+      <DependentUpon>ProgressWindow.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Utilities\StringWriterWithEncoding.cs" />
+    <Compile Include="WIP.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="WIP.Designer.cs">
+      <DependentUpon>WIP.cs</DependentUpon>
+    </Compile>
+    <EmbeddedResource Include="Affiche.resx">
+      <DependentUpon>Affiche.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="AsciiDoc\AsciiDocExportDialog.resx">
+      <DependentUpon>AsciiDocExportDialog.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="AvroGeneration\AvroGenDialog.resx">
+      <DependentUpon>AvroGenDialog.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CodeComp\codecomponentForm.resx">
+      <DependentUpon>codecomponentForm.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CodeComp\Comment.resx">
+      <DependentUpon>Comment.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Configuration\ConfigurationEditor.resx">
+      <DependentUpon>ConfigurationEditor.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Configuration\ImportConfigurationDialog.resx">
+      <DependentUpon>ImportConfigurationDialog.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="DialFile.resx">
+      <DependentUpon>DialFile.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="DialGenerXSD.resx">
+      <DependentUpon>DialGenerXSD.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ExpiredForm.resx">
+      <DependentUpon>ExpiredForm.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form1.resx">
+      <DependentUpon>Form1.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="JsonGeneration\DialCodelistExportToJson.resx">
+      <DependentUpon>DialCodelistExportToJson.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="JsonGeneration\DialExportCodelistToJsonTemplate.resx">
+      <DependentUpon>DialExportCodelistToJsonTemplate.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="manageIBO\DialMultipleRef.resx">
+      <DependentUpon>DialMultipleRef.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Option\AboutForm.resx">
+      <DependentUpon>AboutForm.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Option\DialCodeList.resx">
+      <DependentUpon>DialCodeList.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Option\DialCodelistExport.resx">
+      <DependentUpon>DialCodelistExport.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Option\DialCodelistImport.resx">
+      <DependentUpon>DialCodelistImport.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Option\Dialroot.resx">
+      <DependentUpon>Dialroot.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Option\Dialrdf.resx">
+      <DependentUpon>Dialrdf.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Option\DialExport.resx">
+      <DependentUpon>DialExport.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Option\Dialstereos.resx">
+      <DependentUpon>Dialstereos.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Option\Dialjson.resx">
+      <DependentUpon>Dialjson.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Option\DialStereosNamespaces.resx">
+      <DependentUpon>DialStereosNamespaces.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Option\OptionForm.resx">
+      <DependentUpon>OptionForm.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Option\Dialxsd.resx">
+      <DependentUpon>Dialxsd.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <SubType>Designer</SubType>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Utilities\LicenseDialog.resx">
+      <DependentUpon>LicenseDialog.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Utilities\MsgBox.resx">
+      <DependentUpon>MsgBox.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Utilities\ProgressWindow.resx">
+      <DependentUpon>ProgressWindow.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="WIP.resx">
+      <DependentUpon>WIP.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+  </ItemGroup>
+  <ItemGroup>
+    <BootstrapperPackage Include="Microsoft.Net.Framework.2.0">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 2.0 %28x86%29</ProductName>
+      <Install>false</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Net.Framework.3.0">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 3.0 %28x86%29</ProductName>
+      <Install>false</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Net.Framework.3.5">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 3.5</ProductName>
+      <Install>true</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Windows.Installer.3.1">
+      <Visible>False</Visible>
+      <ProductName>Windows Installer 3.1</ProductName>
+      <Install>true</Install>
+    </BootstrapperPackage>
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="Resources\entose_logo-h-pos.png" />
+    <EmbeddedResource Include="Resources\DocHtmlEsmpHeader.txt" />
+    <EmbeddedResource Include="Resources\DocHtmlHeader.txt" />
+    <EmbeddedResource Include="Resources\DocHtmlIECHeader.txt" />
+    <EmbeddedResource Include="Option\entose_logo-h-pos.png" />
+    <EmbeddedResource Include="Resources\CimSyntaxgen-Config.xml" />
+    <Content Include="Option\XMLOptData.xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="app.config" />
+    <None Include="packages.config" />
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <EmbeddedResource Include="Resources\CoverAndIntro.adoc" />
+    <EmbeddedResource Include="Resources\CoverAndIntro_61970.adoc" />
+  </ItemGroup>
+  <ItemGroup />
+  <Import Project="$(MSBuildBinPath)\Microsoft.CSharp.targets" />
+  <PropertyGroup>
+    <PreBuildEvent>
+    </PreBuildEvent>
+    <PostBuildEvent>
+    </PostBuildEvent>
+  </PropertyGroup>
+</Project>

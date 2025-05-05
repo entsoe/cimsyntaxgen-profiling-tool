@@ -1,0 +1,104 @@
+<?xml version="1.0"?>
+<add-in>
+  <appSettings>
+    <configuration name="VersionConfig" value="2020-11-03" />
+    <configuration name="Log" value="Checked" />
+    <configuration name="StereotypeNameSpaces" value="Checked" />
+    <configuration name="Xmlbase" value="Checked" />
+    <configuration name="ImportCodeList" value="Checked" />
+    <configuration name="Esmp" value="Checked" />
+    <configuration name="ModeBatch" value="Unchecked" />
+    <configuration name="ModeTest" value="False" />
+    <configuration name="EntsoeKeepInheritancePath" value="Checked" />
+    <configuration name="EntsoeKeepUMLDiagrams" value="Checked" />
+    <configuration name="EntsoeKeepClassDiagrams" value="Checked" />
+    <configuration name="EntsoeKeepHyperlinks" value="Checked" />
+    <configuration name="EntsoeManageCodeList" value="Checked" />
+    <configuration name="TransferForJsonEnabled" value="Unchecked" />
+    <configuration name="NavigationEnabled" value="Unchecked" />
+    <configuration name="CodeComponent" value="Unchecked" />
+    <configuration name="XSDByRef" value="Unchecked" />
+    <configuration name="SelectedCanonicalPackagesForXsdToProf" value="IEC61970,IEC61968" />
+    <configuration name="ImageExt" value=".png" />
+  </appSettings>
+  <dataProfile>
+    <profdata name="DefaultXSDFilePath" value=".\\essai.xsd" />
+    <profdata name="CurrentXSDFilePath" value="@%AppData%\\ENTSO-E\\CimSyntaxGen\\XSD\\EndDeviceEvents.json" />
+    <profdata name="ExtensiontXSDFilePath" value="@%AppData%\\ENTSO-E\\CimSyntaxGen\\XSD\\urn-entsoe-eu-local-extension-types.xsd" />
+    <profdata name="DefaultProfileNamespace" value="http://iec.ch.tc57/Profile1#" />
+    <profdata name="DefaultTargetNamespace" value="urn:IEC62325.351:wg16:acknowledgementdocument:5:1" />
+    <profdata name="ProfileNamespace" value="http://iec.ch/TC57/ns/CIM/DiagramLayout-EU/3.0#" />
+    <profdata name="TargetNamespace" value="urn:ebix.eu:ProofOfConcept:1:0" />
+    <profdata name="DefaultRootModelURI" value="http://iec.ch/TC57/CIM100#" />
+    <profdata name="RootModelURI" value="http://iec.ch/TC57/2010/CIM-schema-cim15#" />
+    <profdata name="Prefix" value="dl" />
+	<profdata name= "RootModelURIPrefix" value="cim" />
+    <profdata name="EnvelopName" value="ExampleEvents" />
+    <profdata name="SelectedProfileForJson" value="680" />
+    <profdata name="URICodelist" value="urn:entsoe.eu:wgedi:codelists" />
+    <profdata name="CodeListLocation" value="urn:entsoe.eu:wgedi:codelists" />
+    <profdata name="CodeListLocalLocation" value="urn-entsoe-eu-local-extension-types.xsd" />
+    <profdata name="URISchemaLocation" value="" />
+    <profdata name="PrefixCodelist" value="ecl" />
+    <profdata name="Version" value="1.0" />
+    <profdata name="ListStereoNamespace" value="European|Entsoe|Operation|Abstract|ShortCircuit|Description" />
+    <profdata name="ListStereoNamspaceExportable" value="ShortCircuit|Operation" />
+    <profdata name="EntsoeEquipmentProfile" value="EquipmentProfile" />
+    <!--    " DataTypesDomain  used for certain profile architecture when such a domain exists " -->
+    <profdata name="DataTypesDomain" value="DomainProfile" />
+    <profdata name="ListSingularName" value="Status|Address|StreetAddress" />
+    <profdata name="EntsoeExpStereo" value="European" />
+    <!--    "PackageExtension        deprecated will be deleted in future version " -->
+    <profdata name="PackageExtension" value="Extension" />
+    <profdata name="LastExportedProfile" value="" />
+    <profdata name="LastCodeListsDirectory" value="" />
+    <profdata name="LastCodeListsFilename" value="" />	  
+	<profdata name="FlatDatatypes" value="" />
+    <profdata name="CCTypeOfDocument" value="IS" />
+    <profdata name="CCStandardNumber" value="61970-600 ed1" />
+    <profdata name="CCProfileName" value="DiagramLayoutProfile" />
+    <profdata name="CCCodeComponentName" value="XSD_Schema" />
+    <profdata name="CCDiffusionState" value="Draft" />
+    <profdata name="CCVersionStateInfo" value="3.0.0" />
+    <profdata name="CCselectedProfiles" value="" />
+    <profdata name="CCLightFull" value="full" />
+    <profdata name="CCPublicationDate" value="2020-10-12" />
+    <profdata name="CCSelectedFiles" value="" />
+    <profdata name="CCPackageName" value="" />
+    <shacldata name="imports" value="" />
+    <shacldata name="descriptionAttributeCardinality" value="This constraint validates the cardinality of the property (attribute)." />
+    <shacldata name="messageAttributeCardinality" value="Cardinality violation. Upper bound shall be 1 | Cardinality violation. Missing required property (attribute). | Cardinality violation. Upper bound shall be 1 or Missing required property (attribute) " />
+    <shacldata name="descriptionAssociationCardinality" value="This constraint validates the cardinality of the association at the used direction." />
+    <shacldata name="messageAssociationCardinality" value="Cardinality violation. Upper bound shall be 1. | Cardinality violation. Missing required association.| Cardinality violation. Upper bound shall be 1 or Missing required association." />
+    <shacldata name="descriptionValueType" value="This constraint validates the value type of the  association at the used direction." />
+    <shacldata name="messageValueType" value="One of the following does not conform: 1) The value type shall be IRI; 2) The value type shall be an instance of the class: {the IRI of the class}." />
+    <shacldata name="descriptionDatatype" value="This constraint validates the datatype of the attribute" />
+    <shacldata name="messageDatatype" value="The datatype is not literal or it violates the xsd datatype. | The datatype is not IRI (Internationalized Resource Identifier) or it is an enumerated value which is not part of the enumeration. | Blanknode (compound datatype) Violation. Either it is not a BlankNode (nested structure, compound datatype) or it is not the right class"/>
+    <profstereo name="European" prefix="eu" uri="http://iec.ch/TC57/CIM100-European#" html="Checked" rdfs="Checked" desc="Unchecked" />
+    <profstereo name="Entsoe" prefix="entsoe" uri="http://entsoe.eu/CIM/SchemaExtension/3/1#" html="Checked" rdfs="Checked" desc="Unchecked" />
+    <profstereo name="Operation" prefix="cim" uri="http://iec.ch/TC57/CIM100#" html="Checked" rdfs="Checked" desc="Unchecked" />
+    <profstereo name="Abstract" prefix="cim" uri="http://iec.ch/TC57/CIM100#" html="Unchecked" rdfs="Checked" desc="Unchecked" />
+    <profstereo name="ShortCircuit" prefix="cim" uri="http://iec.ch/TC57/CIM100#" html="Checked" rdfs="Checked" desc="Unchecked" />
+	<profstereo name="Description" prefix="cim" uri="http://iec.ch/TC57/CIM100#" html="Checked" rdfs="Checked" desc="Unchecked" />
+	<jsondata   name="LastJsonExportedFile" value="" />
+    <jsondata   name="LastJsonCodelistExportDirectory" value="" />
+	<jsondata   name="LastJsonCodelistExportFilename" value="" />
+    <jsondata   name="LastJsonLocalCodelistExportDirectory" value="" />
+	<jsondata   name="LastJsonLocalCodelistExportFilename" value="" />
+	<jsondata   name="ForWg" value="wg16" />
+	<jsondata   name="CanonicalBaseURI" value="http://iec.ch/TC57/2020/" />
+	<jsondata   name="JsonNameSpace" value="http://iec.ch/TC57/2020/CIM-JsonProfiles/EndDeviceEvents# " />
+	<jsondata   name="JsonSchemaID" value="https://iec.ch/TC57/2020.EndDeviceEvents.schema.json" />
+	<jsondata   name="JsonCodelistSchemaReference" value="http://iec.ch/TC57/2013/CIM-schema-cim16" />
+	<jsonata    name="JsonCodelistSchemaID" value="" />
+	<jsondata name="JsonSchemaVersions" value="http://json-schema.org/draft-07/schema#|http://json-schema.org/draft/2019-09/schema#" />
+	<jsondata   name="JsonSchemaVersion" value="http://json-schema.org/draft-07/schema#"/>
+	<jsondata name="CodeListModelURI" value="http://iec.ch/TC57/2010/62325-351-Ed3#" />
+	<jsondata   name="JsonCodelistSchemaID" value="urn-entsoe-eu-wgedi-codelists" />
+	<jsondata   name="JsonCodeListschemalocation" value="@%AppData%\\ENTSO-E\\CimSyntaxGen\\wg16\\urn-entsoe-eu-wgedi-codelists.xsd" />
+	<jsondata   name="JsonLocalCodeListSchemaLocation" value="@%AppData%\\ENTSO-E\\CimSyntaxGen\\wg16\\urn-entsoe-eu-wgedi-codelists.xsd" />
+    <avrodata   name="LastAvroOutputDirectory" value="" />
+    <avrodata   name="LastAvroNamespace" value="" />
+	<asciidocdata   name="LastAsciiDocOutputDirectory" value=""/>
+  </dataProfile>
+</add-in>

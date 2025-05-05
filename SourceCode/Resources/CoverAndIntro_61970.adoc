@@ -1,0 +1,100 @@
+﻿:figure-number: 0
+:listing-number: 0
+:table-number: 0
+:figure-caption: Figure {counter:chapter}.
+:listing-caption: Listing {chapter}.
+:table-caption: Table {chapter}.
+:imagesdir: ./images
+
+:doctype: book
+:toc: macro
+:toclevels: 3
+:preamble: true
+:sectnums:
+[discrete]
+:title-page:
+image::entose_logo-h-pos.png[align="center"]
+
+
+[discrete]
+[.text-center]
+=== [.silver]#European Network of Transmission System Operators for Electricity#
+'''
+[discrete]
+[.text-center]
+= [.black]#$TITLE$#
+'''
+[discrete]
+[.text-center]
+==== [.black]#$CURRENTDATE$#
+[discrete]
+[.text-center]
+==== [.black]#APPROVED DOCUMENT#
+[discrete]
+[.text-center]
+==== [.black]#VERSION 1.0#
+
+
+[discrete]
+[.text-center]
+== [.black]#Copyright notice:#
+[.text-left]
+*Copyright © ENTSO-E. All Rights Reserved.* +
+[.text-left]
+This document and its whole translations may be copied and furnished to others, and derivative
+works that comment on or otherwise explain it or assist in its implementation may be prepared,
+copied, published and distributed, in whole or in part, without restriction of any kind, provided46
+that the above copyright notice and this paragraph are included on all such copies and
+derivative works.However, this document itself may not be modified in any way, except for
+literal and whole translation into languages other than English and under all circumstances, the
+copyright notice or references to ENTSO-E may not be removed. +
+[.text-left]
+This document and the information contained herein is provided on an "as is" basis. +
+[.text-left]
+*ENTSO-E DISCLAIMS ALL WARRANTIES, EXPRESS OR IMPLIED, INCLUDING BUT NOT
+LIMITED TO ANY WARRANTY THAT THE USE OF THE INFORMATION HEREIN WILL NOT
+INFRINGE ANY RIGHTS OR ANY IMPLIED WARRANTIES OF MERCHANTABILITY OR
+FITNESS FOR A PARTICULAR PURPOSE.*
+[discrete]
+[.text-left]
+== [.black]#Maintenance notice:#
+[.text-left]
+*This document is maintained by the ENTSO-E CIM EG. Comments or remarks are to be
+provided at [.blue]#cim@entsoe.eu#.* +
+
+*NOTE CONCERNING WORDING USED IN THIS DOCUMENT* +
+
+The force of the following words is modified by the requirement level of the document in which
+they are used.
+
+* SHALL: This word, or the terms “REQUIRED” or “MUST”, means that the definition is an
+absolute requirement of the specification.
+* SHALL NOT: This phrase, or the phrase “MUST NOT”, means that the definition is an
+absolute prohibition of the specification.
+* SHOULD: This word, or the adjective “RECOMMENDED”, means that there may exist valid
+reasons in particular circumstances to ignore a particular item, but the full implications must
+be understood and carefully weighed before choosing a different course.
+* SHOULD NOT: This phrase, or the phrase “NOT RECOMMENDED”, means that there m ay
+exist valid reasons in particular circumstances when the particular behaviour is acceptable
+or even useful, but the full implications should be understood and the case carefully weighed
+before implementing any behaviour described with this label.
+* MAY: This word, or the adjective “OPTIONAL”, means that an item is truly optional. +
+
+[discrete]
+== [.black]#Revision History#
+[cols="1,1, 2, 5", width="80%"]
+|===
+|Version |Release |Date |Comments
+
+|0
+|1
+|$CURRENTDATE$
+|First drafting of the document.
+|===
+
+<<<
+
+toc::[]
+
+<<<
+
